@@ -40,3 +40,31 @@ Warehouse Resizing | Supports multi-cluster warehouses to auto-scale based on de
 Best Use Cases | Ideal for handling high concurrent user queries or varying workloads | Best for running resource-intensive queries faster
 Cost Considerations | Costs depend on activated clusters; dynamic scaling optimizes spend | Costs increase with larger warehouses; may be less cost-efficient for concurrency
 Snowflake Feature Used | Multi-cluster warehouses with Auto-Scaling | Warehouse resizing through Snowflake console or SQL commands
+
+# Example SQL Snippets
+```sql
+USE ROLE SYSADMIN;
+
+CREATE
+OR ALTER WAREHOUSE EXERCISE_WH 
+WITH 
+WAREHOUSE_SIZE = XSMALL 
+MIN_CLUSTER_COUNT = 1 
+MAX_CLUSTER_COUNT = 3 
+AUTO_SUSPEND = 600 
+AUTO_RESUME = TRUE 
+INITIALLY_SUSPENDED = TRUE
+COMMENT = 'LEARNING WH CREATION';
+
+DESC WAREHOUSE EXERCISE_WH;
+
+SHOW WAREHOUSES;
+
+ALTER WAREHOUSE EXERCISE_WH RESUME;
+
+ALTER WAREHOUSE EXERCISE_WH SUSPEND;
+
+ALTER WAREHOUSE EXERCISE_WH SET MAX_CLUSTER_COUNT = 5;
+
+DROP WAREHOUSE EXERCISE_WH;
+```
