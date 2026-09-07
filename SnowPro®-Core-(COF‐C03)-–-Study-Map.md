@@ -1,5 +1,3 @@
-# SnowPro® Core (COF-C03) – Study Map
-
 Built from the official *SnowPro Core COF-C03 Exam Study Guide* (last updated July 8, 2026).
 Each **Sub topic Description** cell links to three official Snowflake sources:
 
