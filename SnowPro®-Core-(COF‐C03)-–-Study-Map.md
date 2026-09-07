@@ -1,3 +1,5 @@
+# SnowPro® Core (COF-C03) – Study Map
+
 Built from the official *SnowPro Core COF-C03 Exam Study Guide* (last updated July 8, 2026).
 Each **Sub topic Description** cell links to three official Snowflake sources:
 
@@ -5,7 +7,18 @@ Each **Sub topic Description** cell links to three official Snowflake sources:
 - 🎓 **Study** – official Snowflake University course, tutorial, or quickstart
 - 💻 **Syntax / Code** – official SQL reference, command syntax, or code examples
 
-Suggested workflow: read 📘, do the hands-on 🎓 in a free trial account, then commit the 💻 syntax to memory. Weight your time by domain: D1 31 %, D4 21 %, D2 20 %, D3 18 %, D5 10 %.
+Suggested workflow: read 📘, do the hands-on 🎓 in a free trial account, then commit the 💻 syntax to memory.
+
+**Weight your study time by domain (highest weighting first):**
+
+| Priority | Domain | Exam Weighting | Rows in this map |
+|---|---|---|---|
+| 1 | D1 – Snowflake AI Data Cloud Features and Architecture | 31 % | 1–38 |
+| 2 | D4 – Performance Optimization, Querying, and Transformation | 21 % | 81–97 |
+| 3 | D2 – Account Management and Data Governance | 20 % | 39–62 |
+| 4 | D3 – Data Loading, Unloading, and Connectivity | 18 % | 63–80 |
+| 5 | D5 – Data Collaboration | 10 % | 98–108 |
+| | **Total** | **100 %** | **108** |
 
 Global study material: [Snowflake University](https://learn.snowflake.com/) · [SnowPro Core certification page & practice exam](https://learn.snowflake.com/en/certifications/snowpro-core/) · [Snowflake Quickstarts](https://quickstarts.snowflake.com/) · [Snowflake in 20 minutes tutorial](https://docs.snowflake.com/en/user-guide/tutorials/snowflake-in-20minutes) · [Sample data (TPC-H / TPC-DS)](https://docs.snowflake.com/en/user-guide/sample-data)
 
